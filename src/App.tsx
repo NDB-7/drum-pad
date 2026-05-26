@@ -1,5 +1,10 @@
+import Dashboard from "./components/Dashboard";
+
 export default function App() {
   return (
-    <div>App</div>
+    <div className="flex flex-col items-center pt-6 gap-6">
+      <h1 className="text-3xl font-bold">Music Dashboard</h1>
+      <Dashboard />
+    </div>
   )
 }
