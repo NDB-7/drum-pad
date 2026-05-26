@@ -1,24 +1,5 @@
-import { type SampleType } from "../types";
+import { SAMPLES } from "../constants"
 import Sample from "./Sample"
-
-const SAMPLES: SampleType[] = [
-  {
-    name: "Kick",
-    filename: "kick.wav",
-  },
-  {
-    name: "Snare",
-    filename: "snare.wav",
-  },
-  {
-    name: "Hi-Hat",
-    filename: "hihat.wav",
-  },
-  {
-    name: "Open-Hat",
-    filename: "openhat.wav",
-  },
-];
 
 export default function Dashboard() {
   return (
